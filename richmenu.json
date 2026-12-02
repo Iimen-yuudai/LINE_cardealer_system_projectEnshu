@@ -1,0 +1,32 @@
+{
+  "size": { "width": 2500, "height": 1686 },
+  "selected": true,
+  "name": "dealer-main-menu-v1",
+  "chatBarText": "メニュー",
+  "areas": [
+    {
+      "bounds": { "x": 0, "y": 0, "width": 833, "height": 843 },
+      "action": { "type": "uri", "label": "Web予約", "uri": "https://REPLACE_ME/web-reservation" }
+    },
+    {
+      "bounds": { "x": 833, "y": 0, "width": 833, "height": 843 },
+      "action": { "type": "uri", "label": "試乗予約", "uri": "https://REPLACE_ME/test-drive" }
+    },
+    {
+      "bounds": { "x": 1666, "y": 0, "width": 834, "height": 843 },
+      "action": { "type": "message", "label": "AIに相談する", "text": "AIに相談する" }
+    },
+    {
+      "bounds": { "x": 0, "y": 843, "width": 833, "height": 843 },
+      "action": { "type": "uri", "label": "在庫・新車情報", "uri": "https://REPLACE_ME/stock" }
+    },
+    {
+      "bounds": { "x": 833, "y": 843, "width": 833, "height": 843 },
+      "action": { "type": "uri", "label": "店舗情報・アクセス", "uri": "https://REPLACE_ME/shops" }
+    },
+    {
+      "bounds": { "x": 1666, "y": 843, "width": 834, "height": 843 },
+      "action": { "type": "uri", "label": "予約確認・変更", "uri": "https://REPLACE_ME/booking" }
+    }
+  ]
+}
